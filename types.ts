@@ -4,11 +4,12 @@ export type BigSmallType = 'Big' | 'Small';
 export type BetStatus = 'Pending' | 'Win' | 'Loss';
 export type TransactionStatus = 'Pending' | 'Completed' | 'Rejected';
 export type TransactionType = 'Deposit' | 'Withdrawal' | 'Gift' | 'Reward';
-export type GameMode = '30sec'; // Only 30sec mode remains
+export type GameMode = '30sec' | '1min'; 
 export type ImageSize = '1K' | '2K' | '4K';
 
 export enum GameType {
-  WINGO = 'WINGO', K3 = 'K3', D5 = '5D', TRX = 'TRX', AVIATOR = 'AVIATOR',
+  WINGO = 'WINGO',
+  K3 = 'K3', D5 = '5D', TRX = 'TRX', AVIATOR = 'AVIATOR',
   AVIA_MASTER = 'AVIA_MASTER', MINES = 'MINES', CHICKEN = 'CHICKEN',
   CHICKEN_ROAD_2 = 'CHICKEN_ROAD_2', VORTEX = 'VORTEX', CRICKET = 'CRICKET',
   DRAGON_TIGER = 'DRAGON_TIGER', PLINKO = 'PLINKO', BACCARAT = 'BACCARAT'
@@ -40,8 +41,8 @@ export interface Transaction {
   timestamp: number; 
   utr?: string; 
   upiId?: string; 
-  userUpiId?: string; // New: Depositor's UPI ID
-  screenshotUrl?: string; // New: Base64 or Blob URL of payment screenshot
+  userUpiId?: string; 
+  screenshotUrl?: string; 
   tdsAmount?: number; 
   adminMessage?: string; 
 }

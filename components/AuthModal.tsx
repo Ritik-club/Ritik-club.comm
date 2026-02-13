@@ -25,7 +25,7 @@ export default function AuthModal({ onLogin }: AuthModalProps) {
       <div className="w-full max-w-sm space-y-8 animate-in fade-in duration-700">
         <div className="text-center space-y-2">
           <div className="w-20 h-20 bg-blue-600 rounded-3xl mx-auto flex items-center justify-center shadow-2xl font-orbitron text-4xl">R</div>
-          <h1 className="text-3xl font-black font-orbitron tracking-tighter">Ritik Club</h1>
+          <h1 className="text-3xl font-black font-orbitron tracking-tighter uppercase">Ritik Club</h1>
         </div>
 
         <div className="flex bg-white/5 p-1 rounded-2xl">
