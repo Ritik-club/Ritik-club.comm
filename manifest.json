@@ -1,0 +1,23 @@
+
+{
+  "name": "Ritik Club Official",
+  "short_name": "RitikClub",
+  "description": "Premium Color Prediction App",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#11131a",
+  "theme_color": "#11131a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/6582/6582109.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/6582/6582109.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
